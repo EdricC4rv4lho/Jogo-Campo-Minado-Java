@@ -5,7 +5,9 @@
   Isso pode gerar uma explosão ou levá-lo a ganhar o jogo.
 
 ====================================================!!==============================================================
+
 ->NO CÓDIGO DA CLASSE "APLICACAO", AONDE ESTÃO DEWFINIDOS OS PARAMENTROS, VOCÊ PODE MUDÁ-LOS PARA UMA COMPLEXIDADE MAIOR DO JOGO. 
 O PRIMEIRO É O NUMEOR DE LINHAS, O SEGUNDO DE COLUNAS E O TERCEIRO DE BOMBAS! BOA SORTE!
+
 ====================================================!!===============================================================
 BOM JOGO!
